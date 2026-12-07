@@ -20,6 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&display=swap">
   <link rel="stylesheet" href="../assets/css/style.css?v=20261105a">
+<link rel="stylesheet" href="../assets/css/model-3d.css?v=20261016b">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to Main Content</a>
@@ -51,6 +52,16 @@
         <div><dt>Year</dt><dd>2020</dd></div>
       </dl>
     </div>
+    <section class="wrap model-3d" aria-label="3D model">
+      <h2 class="label">3D model</h2>
+      <div class="model-grid" style="grid-template-columns:minmax(0,1fr);max-width:560px;margin:0 auto">
+        <figure class="model-card">
+          <model-viewer disable-zoom autoplay animation-name="ready__loop" src="../assets/models/velspresso.glb" data-modes="Ready:ready,Add water:water,Add beans:beans,Grind:grind,Short espresso:short,Long espresso:long,Capsule:capsule" animation-crossfade-duration="0" alt="3D model of the Vélspresso coffee machine" camera-controls touch-action="pan-y" interaction-prompt="none" shadow-intensity="1" shadow-softness="0.8" exposure="1" environment-image="neutral" camera-target="0m 0.14m 0m" camera-orbit="-25deg 72deg 0.85m" max-camera-orbit="auto auto 2m" field-of-view="30deg" loading="lazy" reveal="auto"></model-viewer>
+          <figcaption><strong>Vélspresso</strong><span>Grind beans or use a capsule, then brew</span></figcaption>
+          <div class="states"></div>
+        </figure>
+      </div>
+    </section>
     <section class="wrap project-text" aria-label="About the project">
       <h2 class="label">About the project</h2>
       <p class="lead">The concept is to combine the capabilities of an espresso machine with a Nespresso machine while adding a coffee bean grinder, but keeping a minimalistic design.</p>
@@ -80,5 +91,8 @@
     </div>
   </footer>
   <script src="../assets/js/script.js?v=20261013b" defer></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@google/model-viewer@4.0.0/dist/model-viewer.min.js"></script>
+<script src="../assets/js/aok-3d.js?v=20261015a" defer></script>
+  <script src="../assets/js/model-zoom.js?v=20261016a" defer></script>
 </body>
 </html>
