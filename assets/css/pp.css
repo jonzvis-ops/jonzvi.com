@@ -22,7 +22,8 @@
 .pp .model-3d{padding-top:0}
 .pp .gallery{padding-top:56px}
 /* B: chapters with a number rail */
-.pp-ch{display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:48px;padding-top:20px;padding-bottom:clamp(64px,9vh,104px);border-top:1px solid var(--line)}
+.pp-ch{display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:48px;padding-top:20px;padding-bottom:clamp(64px,9vh,104px);position:relative}
+.pp-ch::before{content:"";position:absolute;top:0;left:var(--gut);right:var(--gut);border-top:1px solid var(--line)}
 .pp-b .pp-heroimg{margin-bottom:clamp(64px,9vh,104px)}
 .pp-rail{position:sticky;top:96px;align-self:start;font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em}
 .pp-rail b{display:block;font-size:15px;color:var(--ink);font-weight:500;letter-spacing:0;margin-bottom:2px}
