@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Product page options</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css">
+<style>
+.ch{max-width:1100px;margin:0 auto;padding:56px 20px 96px}
+.ch h1{font-size:clamp(44px,7vw,96px);line-height:.9;letter-spacing:-.05em;font-weight:800}
+.ch .intro-p{font-size:18px;line-height:1.5;color:#333;max-width:640px;margin-top:20px}
+.opt{display:grid;grid-template-columns:90px 1fr auto;gap:24px;align-items:start;border-top:1px solid var(--line);padding:28px 0}
+.opt .n{font-size:48px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.opt h2{font-size:24px;font-weight:700;letter-spacing:-.02em}
+.opt p{font-size:16px;line-height:1.55;color:#444;margin-top:6px;max-width:560px}
+.opt .go{display:flex;flex-direction:column;gap:8px}
+.opt .go a{display:inline-block;border:1px solid var(--ink);border-radius:999px;padding:9px 18px;color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap}
+.opt .go a:first-child{background:var(--ink);color:var(--bg)}
+.rec{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;border:1px solid;border-radius:999px;padding:1px 8px;margin-left:8px;vertical-align:middle}
+.list{margin-top:40px}
+@media (max-width:700px){.opt{grid-template-columns:1fr;gap:12px}.opt .go{flex-direction:row;flex-wrap:wrap}}
+</style></head>
+<body>
+<div style="background:#111;color:#ccc;font:500 13px/1.5 system-ui,sans-serif;padding:9px 16px;text-align:center">Design preview, not the live site.</div>
+<main class="ch">
+<h1>Product page options</h1>
+<p class="intro-p">Three layouts in the style of the new homepage, built on your real A.O.K. and Renders &amp; Animation pages. The words and pictures are the same. In all three, the project text now comes before the 3D models, as you asked. Each page has a bar at the top to switch options.</p>
+<div class="list">
+<div class="opt"><div class="n">A</div><div><h2>Simple story</h2><p>Same opening as the homepage: facts row, big title, one line beside it. Then the main picture, the text, the 3D models and the gallery, one after another. Closest to what you approved tonight.</p></div><div class="go"><a href="a-o-k/a.html">A.O.K.</a><a href="renders-animation/a.html">Renders &amp; Animation</a></div></div>
+<div class="opt"><div class="n">B</div><div><h2>Chapters <span class="rec">My pick</span></h2><p>Same opening, then each part gets a numbered label on the left (01 About, 02 3D models, 03 Process, 04 Gallery) that stays in view as you scroll. Calm and organised, like Bengt Brummer, and every project page reads the same way.</p></div><div class="go"><a href="a-o-k/b.html">A.O.K.</a><a href="renders-animation/b.html">Renders &amp; Animation</a></div></div>
+<div class="opt"><div class="n">C</div><div><h2>Image opening</h2><p>The first screen is split: title and facts on the left, the project's main picture filling the right half. Strongest first impression of the product, then the same story below.</p></div><div class="go"><a href="a-o-k/c.html">A.O.K.</a><a href="renders-animation/c.html">Renders &amp; Animation</a></div></div>
+</div>
+</main>
+</body></html>
