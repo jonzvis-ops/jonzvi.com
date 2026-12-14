@@ -238,3 +238,15 @@ ul,ol{list-style:none}
   .cards .feat .card .thumb{aspect-ratio:3/2}
 }
 .gallery .full video{width:100%;height:auto;display:block}
+
+/* scroll reveal (only when JS turns it on) */
+.reveal-on .rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal-on .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal-on .rv{opacity:1;transform:none}}
+
+/* contact form: a little calmer and clearer */
+.form{gap:22px 20px}
+.field label{text-transform:uppercase;letter-spacing:.06em;font-size:12px;color:#aaa}
+.field input,.field textarea{border-bottom-color:#555;padding:10px 0;font-size:17px;transition:border-color .2s}
+.field input:hover,.field textarea:hover{border-color:#888}
+.form .btn{margin-top:14px}

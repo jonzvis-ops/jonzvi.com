@@ -59,7 +59,7 @@
       status.className = "status";
       status.textContent = "Sending…";
       var data = new FormData(form);
-      var name = [data.get("first_name"), data.get("last_name")].filter(Boolean).join(" ");
+      var name = data.get("name") || "";
       data.set("subject", "jonzvi.com: " + (data.get("subject") || "New message") + (name ? " — " + name : ""));
       fetch(form.action, { method: "POST", body: data, headers: { Accept: "application/json" } })
         .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
@@ -87,6 +87,32 @@
         .finally(function () { submit.disabled = false; });
     });
   }
+
+  // Scroll reveal: sections fade up as they come into view
+  (function () {
+    if (!("IntersectionObserver" in window)) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var sel = [".intro h1", ".intro-side", ".label-row", ".skills .label", ".skills-grid > div", ".cards > li", ".see-all",
+      ".about > *", ".contact-grid > *", ".project-head", ".hero-img", ".facts", ".model-card", ".project-text",
+      ".process figure", ".gallery > figure", ".gallery > .pair", ".gallery > .vgrid", ".work-row", ".next"].join(",");
+    var els = Array.prototype.slice.call(document.querySelectorAll(sel));
+    if (!els.length) return;
+    document.documentElement.classList.add("reveal-on");
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add("in");
+        io.unobserve(en.target);
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+    els.forEach(function (el) {
+      var sibs = el.parentElement ? Array.prototype.filter.call(el.parentElement.children, function (c) { return els.indexOf(c) !== -1; }) : [];
+      var i = sibs.indexOf(el);
+      if (i > 0) el.style.transitionDelay = Math.min(i % 4, 3) * 90 + "ms";
+      el.classList.add("rv");
+      io.observe(el);
+    });
+  })();
 
   // Footer year
   var y = document.getElementById("year");
