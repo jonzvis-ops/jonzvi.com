@@ -68,11 +68,11 @@
 .pp-tgroup .pp-side{margin-top:28px}
 .pp-media img{transform:none;object-position:50% 50%}
 /* A.O.K. process drawings: whole, same height, open full size */
-.sk-row{display:grid;grid-template-columns:0.75fr 1.78fr 1.78fr;gap:16px;align-items:start}
+.sk-row{display:grid;grid-template-columns:0.75fr 1.7787fr 1.7787fr;gap:16px;align-items:start}
 .sk-row figure{margin:0}
 .sk-open{all:unset;display:block;cursor:zoom-in;width:100%}
 .sk-open:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.sk-sheet{display:block;background:#fff;border:1px solid var(--line);border-radius:4px;padding:10px;transition:border-color .2s}
+.sk-sheet{display:block;background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:border-color .2s}
 .sk-open:hover .sk-sheet{border-color:var(--ink)}
 .sk-sheet img{display:block;width:100%;height:auto}
 .sk-cap{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--ink);padding-top:10px}
