@@ -1,6 +1,6 @@
 /* jonzvi.com — "Studio Minimal" design (2026) */
 :root{
-  --bg:#f6f5f2; --ink:#111; --text:#444; --mute:#777; --line:#dddcd7; --soft:#ecebe6;
+  --bg:#f6f5f2; --ink:#111; --text:#444; --mute:#5c5c5c; --line:#dddcd7; --soft:#ecebe6;
   --gut:40px; --max:1280px;
   --font:"Inter Tight",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
 }
@@ -72,7 +72,7 @@ ul,ol{list-style:none}
 .tag.draft{border-color:#b5651d;color:#b5651d}
 .crumb .tag{margin-left:6px;font-size:11px;border:1px solid;border-radius:999px;padding:1px 8px;text-transform:uppercase;letter-spacing:.04em}
 .story{display:grid;gap:22px;max-width:680px}
-.story dt{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.story dt{font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
 .story dd{font-size:18px;line-height:1.6;color:var(--text)}
 .degree{padding-top:72px}
 
@@ -116,7 +116,7 @@ ul,ol{list-style:none}
 .form{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;align-content:start}
 .field{grid-column:span 2;display:flex;flex-direction:column;gap:6px}
 .field.half{grid-column:span 1}
-.field label{font-size:13px;color:#999}
+.field label{font-size:13px;color:#aaa}
 .field input,.field textarea{width:100%;background:transparent;border:0;border-bottom:1px solid #444;color:var(--bg);font:16px var(--font);padding:8px 0;border-radius:0;resize:vertical}
 .field input:focus,.field textarea:focus{outline:0;border-color:var(--bg)}
 .form .btn{grid-column:span 2;justify-self:start;margin-top:8px}

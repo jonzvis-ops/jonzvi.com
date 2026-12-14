@@ -59,7 +59,7 @@
       status.className = "status";
       status.textContent = "Sending…";
       var data = new FormData(form);
-      var name = [data.get("first_name"), data.get("last_name")].filter(Boolean).join(" ");
+      var name = data.get("name") || "";
       data.set("subject", "jonzvi.com: " + (data.get("subject") || "New message") + (name ? " — " + name : ""));
       fetch(form.action, { method: "POST", body: data, headers: { Accept: "application/json" } })
         .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
