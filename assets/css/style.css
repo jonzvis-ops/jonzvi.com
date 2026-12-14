@@ -251,16 +251,18 @@ ul,ol{list-style:none}
 .field input:hover,.field textarea:hover{border-color:#888}
 .form .btn{margin-top:14px}
 
-/* homepage: big photo opening; the text sits just under the grill, never over it */
-.photo-hero{background:#bec1c3}
-.photo-hero-frame{position:relative;max-width:1320px;margin:0 auto;aspect-ratio:1920/1075;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
-.photo-hero-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(190,193,195,0) 78%,#bec1c3)}
-.photo-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
-.photo-hero .intro{position:relative;z-index:1;margin-top:calc(min(100vw,1320px) * -.065);padding-top:0}
-.photo-hero .intro-side p{color:#1a1a1a}.photo-hero .intro-side .small{color:#3a3a3a}
+/* homepage: big photo opening. PC: zoomed photo fills the right side, text on the left. Phone: photo on top, text just under the grill */
+.photo-hero{position:relative;background:#adb2b5;overflow:hidden}
+.photo-hero-frame{position:absolute;top:0;right:0;bottom:0;width:64%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%);mask-image:linear-gradient(90deg,transparent,#000 22%)}
+.photo-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:28% 50%}
+.photo-hero .intro{position:relative;z-index:1;min-height:min(84vh,820px);display:flex;flex-direction:column;justify-content:flex-end;gap:28px;padding-top:120px;padding-bottom:56px}
+.photo-hero .intro>*{max-width:min(40%,560px)}
+.photo-hero .intro h1{font-size:clamp(48px,6.5vw,104px)}
+.photo-hero .intro-side p{color:#1a1a1a}.photo-hero .intro-side .small{color:#333}
 .home .photo-hero+.skills{padding-top:56px}
 @media (max-width:760px){
-  .photo-hero-frame{aspect-ratio:5/4;-webkit-mask-image:none;mask-image:none}
-  .photo-hero-img{object-position:55% 100%}
-  .photo-hero .intro{margin-top:-7vw}
+  .photo-hero-frame{position:relative;width:100%;aspect-ratio:1/1;-webkit-mask-image:none;mask-image:none}
+  .photo-hero-img{object-position:45% 60%}
+  .photo-hero .intro{min-height:0;margin-top:-8vw;padding-top:0;padding-bottom:36px;gap:20px}
+  .photo-hero .intro>*{max-width:none}
 }
