@@ -1,11 +1,11 @@
 /* Product page options, in the homepage style */
 .pp .crumb{padding-top:28px}
-.pp-open{display:grid;grid-template-columns:1fr minmax(260px,380px);grid-template-rows:auto 1fr;column-gap:56px;padding-top:20px;padding-bottom:clamp(40px,7vh,72px);min-height:calc(72vh - 76px)}
+.pp-open{display:grid;grid-template-columns:1fr minmax(260px,380px);grid-template-rows:auto 1fr;column-gap:56px;padding-top:20px;padding-bottom:clamp(40px,6vh,64px)}
 .pp-facts{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;padding-top:14px;border-top:1px solid var(--line);align-self:start}
 .pp-facts div{display:flex;flex-direction:column-reverse}
 .pp-facts dt{font-size:14px;color:var(--mute);line-height:1.4}
 .pp-facts dd{font-size:14px;color:var(--ink);font-weight:500;line-height:1.4}
-.pp-open .title{align-self:end;font-size:clamp(56px,10vw,168px);line-height:.88;letter-spacing:-.055em;font-weight:800;margin-top:48px}
+.pp-open .title{align-self:end;font-size:clamp(56px,10vw,168px);line-height:.88;letter-spacing:-.055em;font-weight:800;margin-top:clamp(48px,8vh,88px)}
 .pp-open .wordmark{line-height:0;color:var(--ink)}
 .pp-open .wordmark svg{display:block;width:100%;max-width:820px;height:auto}
 .pp-side{align-self:end}
