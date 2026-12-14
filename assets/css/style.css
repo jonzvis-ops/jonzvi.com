@@ -276,6 +276,6 @@ ul,ol{list-style:none}
 @media (max-width:760px){
   .home .opening{display:block;min-height:0;padding-top:12px;padding-bottom:16px}
   .home .opening .intro{display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;min-height:calc(100vh - 76px - 72px);min-height:calc(100svh - 76px - 72px);padding-bottom:40px}
-  .home .opening .intro h1{font-size:min(19vw,96px);margin:32px 0}
+  .home .opening .intro h1{align-self:auto;font-size:min(22vw,120px);margin:32px 0}
   .home .opening .intro-side{margin-top:0}
 }
