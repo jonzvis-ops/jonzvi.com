@@ -250,3 +250,34 @@ ul,ol{list-style:none}
 .field input,.field textarea{border-bottom-color:#555;padding:10px 0;font-size:17px;transition:border-color .2s}
 .field input:hover,.field textarea:hover{border-color:#888}
 .form .btn{margin-top:14px}
+
+/* home: calm opening (one sentence, then one project photo) */
+.calm-intro{padding-top:clamp(56px,9vh,104px);padding-bottom:clamp(32px,5vh,52px)}
+.calm-intro h1{max-width:20em;font-size:clamp(26px,2.9vw,40px);line-height:1.22;letter-spacing:-.022em;font-weight:500;color:var(--ink)}
+.calm-meta{margin-top:18px;font-size:15px;color:var(--mute)}
+.calm-meta a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);transition:border-color .2s}
+.calm-meta a:hover{border-color:var(--ink)}
+.calm-hero{display:block;text-decoration:none}
+.calm-hero-img{display:block;overflow:hidden;border-radius:4px;background:#bdbdbb;height:clamp(260px,54vh,560px)}
+.calm-hero-img img{width:100%;height:100%;object-fit:cover;object-position:56% 55%;transition:transform .6s}
+.calm-hero:hover .calm-hero-img img{transform:scale(1.02)}
+.calm-hero .meta{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:14px}
+.calm-hero .name{font-size:clamp(20px,2vw,24px);font-weight:600;letter-spacing:-.02em}
+.calm-hero .yr{font-size:14px;color:var(--mute)}
+.calm-hero .tag{display:inline-block;vertical-align:middle;margin-left:10px;font:500 11px var(--font);letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--line);color:var(--mute);border-radius:999px;padding:3px 9px;font-style:normal}
+.home .calm-hero+.work{padding-top:120px}
+/* calmer cards on the home page */
+.home .card .name{font-size:clamp(19px,1.8vw,22px);font-weight:600;letter-spacing:-.02em}
+.home .card .tag{border-color:var(--line);color:var(--mute)}
+.home .cards{gap:48px 28px}
+/* skills as a small list inside About */
+.mini-skills{display:grid;grid-template-columns:1fr 1fr;gap:16px 28px;margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.mini-skills dt{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin-bottom:2px}
+.mini-skills dd{font-size:15px;line-height:1.5;color:var(--text)}
+@media (max-width:760px){
+  .calm-intro{padding-top:40px}
+  .calm-hero-img{height:auto;aspect-ratio:4/3}
+  .calm-hero .meta{flex-direction:column;gap:2px}
+  .home .calm-hero+.work{padding-top:80px}
+  .mini-skills{grid-template-columns:1fr}
+}
