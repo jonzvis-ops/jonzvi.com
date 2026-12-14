@@ -237,3 +237,4 @@ ul,ol{list-style:none}
   .cards{grid-template-columns:1fr;gap:32px}
   .cards .feat .card .thumb{aspect-ratio:3/2}
 }
+.gallery .full video{width:100%;height:auto;display:block}
