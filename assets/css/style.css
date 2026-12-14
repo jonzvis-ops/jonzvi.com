@@ -251,8 +251,16 @@ ul,ol{list-style:none}
 .field input:hover,.field textarea:hover{border-color:#888}
 .form .btn{margin-top:14px}
 
-/* homepage: big photo opening, with the text below it */
-.photo-hero{background:#b9babd}
-.photo-hero-img{display:block;width:100%;height:min(62vh,640px);object-fit:cover;object-position:50% 58%}
-.photo-hero+.intro{padding-top:48px}
-@media (max-width:760px){.photo-hero-img{height:auto;aspect-ratio:4/3;object-position:50% 55%}.photo-hero+.intro{padding-top:32px}}
+/* homepage: big photo opening; the text sits just under the grill, never over it */
+.photo-hero{background:#bec1c3}
+.photo-hero-frame{position:relative;max-width:1320px;margin:0 auto;aspect-ratio:1920/1075;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.photo-hero-frame:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(190,193,195,0) 78%,#bec1c3)}
+.photo-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.photo-hero .intro{position:relative;z-index:1;margin-top:calc(min(100vw,1320px) * -.065);padding-top:0}
+.photo-hero .intro-side p{color:#1a1a1a}.photo-hero .intro-side .small{color:#3a3a3a}
+.home .photo-hero+.skills{padding-top:56px}
+@media (max-width:760px){
+  .photo-hero-frame{aspect-ratio:5/4;-webkit-mask-image:none;mask-image:none}
+  .photo-hero-img{object-position:55% 100%}
+  .photo-hero .intro{margin-top:-7vw}
+}
