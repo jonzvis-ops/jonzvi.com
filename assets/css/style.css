@@ -268,6 +268,12 @@ ul,ol{list-style:none}
 .home .opening .skills h3{font-size:20px}
 .home .opening .skills p{font-size:15px}
 .home .opening+.work{padding-top:clamp(72px,12vh,120px)}
+/* computer: the opening alone fills the first screen; skills start below it */
+@media (min-width:761px){
+  .home .opening{display:block;min-height:0}
+  .home .opening .intro{min-height:calc(100vh - 76px - 36px);min-height:calc(100svh - 76px - clamp(20px,3vh,36px))}
+  .home .opening .skills{padding-top:clamp(40px,6vh,72px)}
+}
 @media (max-width:900px){
   .home .opening .intro{grid-template-columns:1fr}
   .home .opening .intro-side{max-width:520px}
