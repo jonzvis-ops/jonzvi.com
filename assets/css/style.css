@@ -250,3 +250,21 @@ ul,ol{list-style:none}
 .field input,.field textarea{border-bottom-color:#555;padding:10px 0;font-size:17px;transition:border-color .2s}
 .field input:hover,.field textarea:hover{border-color:#888}
 .form .btn{margin-top:14px}
+
+/* home: more room in the opening, up to Design skills */
+.home .intro{padding-top:clamp(72px,13vh,148px);padding-bottom:clamp(64px,11vh,120px);gap:72px}
+.home .intro-side{max-width:430px;justify-self:end;padding-bottom:10px}
+.home .intro-side p{font-size:20px;line-height:1.5}
+.home .intro-side .small{font-size:14px;margin-top:14px}
+.home .intro-side .cta{margin-top:30px}
+.home .intro+.skills{padding-top:0}
+.home .skills-grid{gap:48px;margin-top:22px;padding-top:28px}
+.home .skills h3{font-size:20px;margin-bottom:8px}
+.home .skills p{font-size:15px;line-height:1.6}
+@media (max-width:900px){.home .skills-grid{gap:32px 40px}}
+@media (max-width:760px){
+  .home .intro{padding-top:56px;padding-bottom:56px;gap:28px}
+  .home .intro-side{justify-self:start;max-width:none}
+  .home .intro-side p{font-size:18px}
+  .home .skills-grid{gap:24px}
+}
