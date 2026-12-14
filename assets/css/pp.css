@@ -63,3 +63,7 @@
 .pp-heroimg figure{overflow:hidden;border-radius:4px;aspect-ratio:1844/1004}
 .pp-heroimg figure img{width:104.12%;max-width:none;margin:-2.06% 0 0 -2.06%;border-radius:0}
 .pp-media img{transform:scale(1.09);object-position:80% 50%}
+.pp-c .pp-txt{justify-content:flex-start}
+.pp-tgroup{margin:auto 0}
+.pp-tgroup .pp-side{margin-top:28px}
+.pp-media img{transform:scale(1.09);object-position:50% 50%}
