@@ -275,5 +275,6 @@ ul,ol{list-style:none}
 .home .opening .intro{flex:1;align-content:center;padding-top:clamp(40px,8vh,96px);padding-bottom:clamp(40px,8vh,96px)}
 .home .opening+.work{padding-top:clamp(72px,12vh,120px)}
 @media (max-width:760px){
-  .home .opening .intro{align-content:center;padding-top:32px;padding-bottom:48px}
+  .home .opening{display:block;min-height:0;padding-bottom:24px}
+  .home .opening .intro{min-height:calc(100vh - 76px - 96px);min-height:calc(100svh - 76px - 96px);align-content:center;padding-top:32px;padding-bottom:32px}
 }
