@@ -66,4 +66,4 @@
 .pp-c .pp-txt{justify-content:flex-start}
 .pp-tgroup{margin:auto 0}
 .pp-tgroup .pp-side{margin-top:28px}
-.pp-media img{transform:scale(1.09);object-position:50% 50%}
+.pp-media img{transform:none;object-position:50% 50%}
