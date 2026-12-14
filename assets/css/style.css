@@ -271,6 +271,7 @@ ul,ol{list-style:none}
 
 /* home: the opening (headline to Design skills) fills the first screen */
 .home .opening{min-height:calc(100vh - 76px);min-height:calc(100svh - 76px);display:flex;flex-direction:column;padding-bottom:clamp(40px,7vh,72px)}
+.home .opening>*{width:100%}
 .home .opening .intro{flex:1;align-content:center;padding-top:clamp(40px,8vh,96px);padding-bottom:clamp(40px,8vh,96px)}
 .home .opening+.work{padding-top:clamp(72px,12vh,120px)}
 @media (max-width:760px){
