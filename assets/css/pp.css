@@ -67,3 +67,22 @@
 .pp-tgroup{margin:auto 0}
 .pp-tgroup .pp-side{margin-top:28px}
 .pp-media img{transform:none;object-position:50% 50%}
+/* A.O.K. process drawings: whole, same height, open full size */
+.sk-row{display:grid;grid-template-columns:0.75fr 1.78fr 1.78fr;gap:16px;align-items:start}
+.sk-row figure{margin:0}
+.sk-open{all:unset;display:block;cursor:zoom-in;width:100%}
+.sk-open:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.sk-sheet{display:block;background:#fff;border:1px solid var(--line);border-radius:4px;padding:10px;transition:border-color .2s}
+.sk-open:hover .sk-sheet{border-color:var(--ink)}
+.sk-sheet img{display:block;width:100%;height:auto}
+.sk-cap{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--ink);padding-top:10px}
+.sk-cap span{color:var(--mute)}
+@media(max-width:760px){.sk-row{grid-template-columns:1fr 1fr}.sk-row figure:first-child{grid-column:1/-1;max-width:62%;justify-self:center}}
+dialog.sk-lb{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:rgba(17,17,17,.94);color:#fff}
+dialog.sk-lb::backdrop{background:rgba(17,17,17,.94)}
+.sk-lb figure{margin:0;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;padding:56px 16px 20px}
+.sk-lb img{width:100%;height:100%;object-fit:contain}
+.sk-lb figcaption{text-align:center;font-size:14px;padding-top:14px;color:#ddd}
+.sk-lb button{position:absolute;background:none;border:0;color:#fff;font:inherit;font-size:28px;width:56px;height:56px;cursor:pointer;opacity:.8}
+.sk-lb button:hover,.sk-lb button:focus-visible{opacity:1}
+.sk-lb .x{top:4px;right:6px}.sk-lb .pv{left:4px;top:50%;translate:0 -50%}.sk-lb .nx{right:4px;top:50%;translate:0 -50%}
